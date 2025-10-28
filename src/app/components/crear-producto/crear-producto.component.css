@@ -1,0 +1,40 @@
+.container{
+   text-align: justify; 
+  
+     background-image: url('https://runningbalboa.com.co/cdn/shop/files/MRCXY4Q35_1_1200x.JPG?v=1753487197');
+    /*background-image: url('https://picsum.photos/1600/900');
+    /* background-size: cover;   /* la ajusta a toda la pantalla */    
+      background-position: center;
+      background-repeat: no-repeat;
+      background-size: cover;
+      border-radius: 70px;
+      border-color: aliceblue;
+      border-style: solid;
+      background-color:aliceblue;
+      width: 700px;
+      height: 150px;
+      height: 70vh; /* ocupa toda la altura de la ventana */
+     float: left;
+   position: relative; left: 20px; top: 10px;
+}
+.container2{
+   text-align: justify; 
+  
+     background-image: url('https://runningbalboa.com.co/cdn/shop/files/MRCXY4Q35_1_1200x.JPG?v=1753487197');
+    /*background-image: url('https://picsum.photos/1600/900');
+    /* background-size: cover;   /* la ajusta a toda la pantalla */    
+      background-position: center;
+      background-repeat: no-repeat;
+      background-size: cover;
+      border-radius: 70px;
+      border-color: aliceblue;
+      border-style: solid;
+      background-color:aliceblue;
+      width: 700px;
+      height: 150px;
+      height: 70vh; /* ocupa toda la altura de la ventana */
+     position: relative; left: 250px; top: 10px;
+}
+
+ 
+

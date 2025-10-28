@@ -1,0 +1,168 @@
+
+
+.container{
+   text-align: justify; 
+  
+    background-image: url('https://concepto.de/wp-content/uploads/2024/03/natacion-deportes-individuales.jpg');
+    /*background-image: url('https://picsum.photos/1600/900');
+    /* background-size: cover;   /* la ajusta a toda la pantalla */    
+      background-position: center;
+      background-repeat: no-repeat;
+      background-size: cover;
+      border-radius: 70px;
+      height: 50vh; /* ocupa toda la altura de la ventana */
+
+}
+
+
+
+.tituloppal{
+	text-align: left;
+	text-decoration: solid;
+	color: aliceblue;
+	position: relative;
+}
+	&:has(:hover, :focus-within) {
+		.preview:not(:hover, :focus) {
+			opacity: 0.4;
+		}
+	}
+
+
+.card {
+	border: var(--outline-w) solid var(--border-color,transform-style);
+	border-radius: 6px;
+	box-shadow: 0 0 var(--shadow-blur) 0 var(--shadow-color);
+
+	scale: 0.85;
+	rotate: var(--rotation, -4deg);
+	
+	&:focus-within,
+	&:hover {
+		--shadow-blur: 200px;
+		--shadow-color: oklch(var(--gold));
+		--border-color: var(--shadow-color);    
+
+		scale: 1;
+		rotate: 0deg;
+		
+	}
+
+	&:nth-of-type(2) {
+		--bg-pos-y--end: calc(var(--mobile--h) * -1.025);
+		/*       --delay: .25s; */
+		--rotation: 3deg;
+	}
+
+	&:nth-of-type(3) {
+		--bg-pos-y--end: calc(var(--mobile--h) * -2.25);
+		/*       --delay: .5s; */
+		--duration: 6.5s;
+		--rotation: -1deg;
+	}
+
+	&:nth-of-type(4) {
+		--bg-pos-y--end: calc(var(--mobile--h) * -3.75);
+		/*       --delay: .75s; */
+		--duration: 6.75s;
+		--rotation: -5deg;
+	}
+
+	&:nth-of-type(5) {
+		--bg-pos-y--end: calc(var(--mobile--h) * -4.82);
+		/*       --delay: 1s; */
+		--duration: 7s;
+		--rotation: -2deg;
+	}
+
+	&:nth-of-type(6) {
+		--bg-pos-y--end: calc(var(--mobile--h) * -5.85);
+		/*       --delay: 1.25s; */
+		--duration: 7.25s;
+		--rotation: 2deg;
+	}
+
+	&:nth-of-type(7) {
+		--bg-pos-y--end: calc(var(--mobile--h) * -7.21);
+		/*       --delay: 1.5s; */
+		--duration: 7.5s;
+		--rotation: 4deg;
+	}
+}
+
+
+/*termina*/
+.titulo{
+     text-align: center;
+     font-family: fantasy;
+      color:aliceblue
+}
+
+.row{
+    display: flex;
+    justify-content: center; /* Centra horizontalmente */
+    align-items: center;     /* Centra verticalmente */
+    
+}
+
+.parrafo{
+  color:brown;
+  text-align: justify;
+  
+}
+
+
+
+.imagen{
+  width: 700px; /* Ancho fijo de 300 píxeles */
+  height: 450px; /* Altura fija de 200 píxeles */
+  border-radius: 200px;
+ display: flex
+  
+}
+
+.parrafo2{
+  margin-left: 10px;
+   font-family:cursive;
+  color:aliceblue;
+  text-align: center;
+
+  
+}
+.parrafo3{
+    margin-left: 100px;
+     font-family:cursive;
+    color:aliceblue;
+    
+}
+
+.rows{
+    display: flex;
+    justify-content: center; /* Centra horizontalmente */
+    align-items: center;     /* Centra verticalmente */
+     background-position: center;
+      background-repeat: no-repeat;
+      background-size: cover;
+      border-radius: 70px;
+      height: 50vh; /* ocupa toda la altura de la ventana */
+     vertical-align: top;
+      
+}
+
+.imgicon{
+	float: left;
+  margin-right: 5px; /* Espacio entre imagen y texto */
+  width: 20px; 
+  height: 20px; 
+}
+
+.correo{
+	color: antiquewhite;
+	text-align: justify;
+}
+
+.botoncard{
+   color:#9B9B9B ;
+   text-decoration: double;
+   font-weight: bold;
+}
